@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Alertas CAIXAS\u2194GERENTES",
+    "slug": "alert-app",
+    "scheme": "alertapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.example.alertapp",
+      "useNextNotificationsApi": true,
+      "permissions": [],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "notification": {
+        "icon": "./assets/notification-icon.png",
+        "color": "#ffffff",
+        "channelId": "alerts"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.alertapp",
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#ffffff",
+          "sounds": [
+            "./assets/beep.wav"
+          ]
+        }
+      ]
+    ]
+  }
+}

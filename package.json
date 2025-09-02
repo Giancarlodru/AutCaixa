@@ -1,0 +1,31 @@
+{
+  "name": "alert-app",
+  "version": "0.0.1",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start -c",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "lint": "eslint .",
+    "functions:build": "cd functions && npm run build",
+    "functions:deploy": "cd functions && npm run deploy"
+  },
+  "dependencies": {
+    "expo": "~52.0.0",
+    "expo-av": "~14.0.5",
+    "expo-notifications": "~0.29.12",
+    "expo-router": "~4.0.17",
+    "firebase": "^10.12.5",
+    "react": "18.3.1",
+    "react-native": "0.76.2"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.5",
+    "typescript": "~5.6.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
